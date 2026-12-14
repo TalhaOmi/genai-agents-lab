@@ -1,0 +1,12 @@
+﻿.env
+*.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.ipynb_checkpoints/
+chroma_db/
+faiss_index/
+*.log
+.DS_Store
